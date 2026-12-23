@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: pod
+metadata:
+  name: keypod
+  lables:
+    app: nginx
+spec:
+  containers:
+    - name: ngnin
+      image: nginx
+      ports:
+        - containerPort: 80
