@@ -3,11 +3,10 @@ kind: Pod
 metadata:
   name: mypod
   labels:
-    app: nginx
+    app:nginx
 spec:
-  containers:
-    - name: nginx
+  containers: 
+    - name: mynginx
       image: nginx
       ports:
-        - containerPort: 80
-        
+        - containerPort: 80    
